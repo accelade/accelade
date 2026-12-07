@@ -54,7 +54,7 @@
         "svelte": "^5.60.2"
     },
     "devDependencies": {
-        "@playwright/test": "^1.65.1",
+        "@playwright/test": "^1.65.2",
         "@types/node": "^25.5.0",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
